@@ -1,0 +1,1169 @@
+{
+  "tool": "comp-spec inspect-map",
+  "version": 1,
+  "referenceOnly": true,
+  "stateChanged": false,
+  "comp": ".impeccable/mocks/decision/challenger-sevenseg.png",
+  "compSize": {
+    "width": 1344,
+    "height": 756
+  },
+  "inputRegionCount": 20,
+  "regions": [
+    {
+      "id": "brand-wordmark",
+      "kind": "text",
+      "note": "MY GYM condensed white wordmark at top left of matte-black header bar",
+      "grid": null,
+      "box": {
+        "x": 0.0179,
+        "y": 0.0238,
+        "w": 0.0952,
+        "h": 0.045
+      },
+      "px": {
+        "x": 24,
+        "y": 18,
+        "w": 128,
+        "h": 34
+      },
+      "aspect": 3.7647,
+      "palette": [
+        {
+          "hex": "#09090b",
+          "coverage": 0.7786
+        },
+        {
+          "hex": "#f4f4f3",
+          "coverage": 0.1456
+        },
+        {
+          "hex": "#3e3e3e",
+          "coverage": 0.0388
+        },
+        {
+          "hex": "#b8b7b7",
+          "coverage": 0.0272
+        },
+        {
+          "hex": "#787878",
+          "coverage": 0.0097
+        }
+      ],
+      "detail": {
+        "energy": 32.6932
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 1,
+      "cropPath": "region-1.png"
+    },
+    {
+      "id": "nav-links",
+      "kind": "chrome",
+      "note": "Centered uppercase navigation links: TRAINING TIMERS COACHING MEMBERSHIP",
+      "grid": null,
+      "box": {
+        "x": 0.346,
+        "y": 0.0265,
+        "w": 0.308,
+        "h": 0.0397
+      },
+      "px": {
+        "x": 465,
+        "y": 20,
+        "w": 414,
+        "h": 30
+      },
+      "aspect": 13.8,
+      "palette": [
+        {
+          "hex": "#09090a",
+          "coverage": 0.9195
+        },
+        {
+          "hex": "#999a9a",
+          "coverage": 0.0305
+        },
+        {
+          "hex": "#505051",
+          "coverage": 0.0261
+        },
+        {
+          "hex": "#c6c5c4",
+          "coverage": 0.0218
+        },
+        {
+          "hex": "#232833",
+          "coverage": 0.0022
+        }
+      ],
+      "detail": {
+        "energy": 31.592
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 2,
+      "cropPath": "region-2.png"
+    },
+    {
+      "id": "nav-cta",
+      "kind": "control",
+      "note": "Outlined dark button with play triangle and BOOK A FREE TRIAL label",
+      "grid": null,
+      "box": {
+        "x": 0.8259,
+        "y": 0.0185,
+        "w": 0.1525,
+        "h": 0.0556
+      },
+      "px": {
+        "x": 1110,
+        "y": 14,
+        "w": 205,
+        "h": 42
+      },
+      "aspect": 4.881,
+      "palette": [
+        {
+          "hex": "#0c0c0d",
+          "coverage": 0.9263
+        },
+        {
+          "hex": "#eaeae9",
+          "coverage": 0.0342
+        },
+        {
+          "hex": "#37393a",
+          "coverage": 0.0207
+        },
+        {
+          "hex": "#b2b2b2",
+          "coverage": 0.0114
+        },
+        {
+          "hex": "#767676",
+          "coverage": 0.0073
+        }
+      ],
+      "detail": {
+        "energy": 30.4289
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 3,
+      "cropPath": "region-3.png"
+    },
+    {
+      "id": "hero-headline",
+      "kind": "text",
+      "note": "Three-line stacked white condensed headline PRECISION STRENGTH & CONDITIONING",
+      "grid": null,
+      "box": {
+        "x": 0.0179,
+        "y": 0.2116,
+        "w": 0.1905,
+        "h": 0.2063
+      },
+      "px": {
+        "x": 24,
+        "y": 160,
+        "w": 256,
+        "h": 156
+      },
+      "aspect": 1.641,
+      "palette": [
+        {
+          "hex": "#e53818",
+          "coverage": 0.5149
+        },
+        {
+          "hex": "#f8f7f4",
+          "coverage": 0.3446
+        },
+        {
+          "hex": "#c54227",
+          "coverage": 0.0592
+        },
+        {
+          "hex": "#cb6450",
+          "coverage": 0.0451
+        },
+        {
+          "hex": "#f7c7ba",
+          "coverage": 0.0363
+        }
+      ],
+      "detail": {
+        "energy": 41.0734
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 4,
+      "cropPath": "region-4.png"
+    },
+    {
+      "id": "hero-subcopy",
+      "kind": "text",
+      "note": "Three-line off-white body copy on signal-orange ground",
+      "grid": null,
+      "box": {
+        "x": 0.0179,
+        "y": 0.4259,
+        "w": 0.2024,
+        "h": 0.0979
+      },
+      "px": {
+        "x": 24,
+        "y": 322,
+        "w": 272,
+        "h": 74
+      },
+      "aspect": 3.6757,
+      "palette": [
+        {
+          "hex": "#e53818",
+          "coverage": 0.8133
+        },
+        {
+          "hex": "#c94c30",
+          "coverage": 0.0544
+        },
+        {
+          "hex": "#f8cab5",
+          "coverage": 0.0507
+        },
+        {
+          "hex": "#f2a38c",
+          "coverage": 0.0462
+        },
+        {
+          "hex": "#f08169",
+          "coverage": 0.0353
+        }
+      ],
+      "detail": {
+        "energy": 33.0823
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 5,
+      "cropPath": "region-5.png"
+    },
+    {
+      "id": "hero-cta",
+      "kind": "control",
+      "note": "Solid matte-black button with play icon and BOOK A FREE TRIAL text",
+      "grid": null,
+      "box": {
+        "x": 0.0179,
+        "y": 0.537,
+        "w": 0.1518,
+        "h": 0.0635
+      },
+      "px": {
+        "x": 24,
+        "y": 406,
+        "w": 204,
+        "h": 48
+      },
+      "aspect": 4.25,
+      "palette": [
+        {
+          "hex": "#090a0d",
+          "coverage": 0.6
+        },
+        {
+          "hex": "#e83818",
+          "coverage": 0.2546
+        },
+        {
+          "hex": "#c84828",
+          "coverage": 0.0634
+        },
+        {
+          "hex": "#693628",
+          "coverage": 0.0585
+        },
+        {
+          "hex": "#ecedec",
+          "coverage": 0.0234
+        }
+      ],
+      "detail": {
+        "energy": 27.8939
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 6,
+      "cropPath": "region-6.png"
+    },
+    {
+      "id": "hero-backdrop-my",
+      "kind": "text",
+      "note": "Giant white condensed MY display letters left of the athlete head",
+      "grid": null,
+      "box": {
+        "x": 0.2366,
+        "y": 0.1931,
+        "w": 0.189,
+        "h": 0.2196
+      },
+      "px": {
+        "x": 318,
+        "y": 146,
+        "w": 254,
+        "h": 166
+      },
+      "aspect": 1.5301,
+      "palette": [
+        {
+          "hex": "#f8f8f8",
+          "coverage": 0.6806
+        },
+        {
+          "hex": "#e63818",
+          "coverage": 0.2685
+        },
+        {
+          "hex": "#bd4429",
+          "coverage": 0.0182
+        },
+        {
+          "hex": "#dd745e",
+          "coverage": 0.0169
+        },
+        {
+          "hex": "#f7af9e",
+          "coverage": 0.0158
+        }
+      ],
+      "detail": {
+        "energy": 15.0936
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 7,
+      "cropPath": "region-7.png"
+    },
+    {
+      "id": "hero-backdrop-ym",
+      "kind": "text",
+      "note": "Giant white condensed YM display letters right of the athlete head",
+      "grid": null,
+      "box": {
+        "x": 0.5818,
+        "y": 0.1931,
+        "w": 0.1815,
+        "h": 0.2196
+      },
+      "px": {
+        "x": 782,
+        "y": 146,
+        "w": 244,
+        "h": 166
+      },
+      "aspect": 1.4699,
+      "palette": [
+        {
+          "hex": "#f8f7f7",
+          "coverage": 0.6797
+        },
+        {
+          "hex": "#e63818",
+          "coverage": 0.2675
+        },
+        {
+          "hex": "#f8cabb",
+          "coverage": 0.0196
+        },
+        {
+          "hex": "#de745c",
+          "coverage": 0.0176
+        },
+        {
+          "hex": "#bd4129",
+          "coverage": 0.0156
+        }
+      ],
+      "detail": {
+        "energy": 14.7397
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 8,
+      "cropPath": "region-8.png"
+    },
+    {
+      "id": "hero-backdrop-every",
+      "kind": "text",
+      "note": "Condensed white display text EVERY left of the athlete torso",
+      "grid": null,
+      "box": {
+        "x": 0.2366,
+        "y": 0.4841,
+        "w": 0.131,
+        "h": 0.1217
+      },
+      "px": {
+        "x": 318,
+        "y": 366,
+        "w": 176,
+        "h": 92
+      },
+      "aspect": 1.913,
+      "palette": [
+        {
+          "hex": "#f8f7f6",
+          "coverage": 0.5419
+        },
+        {
+          "hex": "#e63a19",
+          "coverage": 0.3737
+        },
+        {
+          "hex": "#d3664f",
+          "coverage": 0.0377
+        },
+        {
+          "hex": "#f3ad9a",
+          "coverage": 0.027
+        },
+        {
+          "hex": "#d3806d",
+          "coverage": 0.0197
+        }
+      ],
+      "detail": {
+        "energy": 18.7426
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 9,
+      "cropPath": "region-9.png"
+    },
+    {
+      "id": "hero-backdrop-counted",
+      "kind": "text",
+      "note": "Condensed white display text NTED right of the athlete hand",
+      "grid": null,
+      "box": {
+        "x": 0.6265,
+        "y": 0.4841,
+        "w": 0.1369,
+        "h": 0.1217
+      },
+      "px": {
+        "x": 842,
+        "y": 366,
+        "w": 184,
+        "h": 92
+      },
+      "aspect": 2,
+      "palette": [
+        {
+          "hex": "#f8f8f7",
+          "coverage": 0.5188
+        },
+        {
+          "hex": "#e53918",
+          "coverage": 0.3756
+        },
+        {
+          "hex": "#f7baab",
+          "coverage": 0.047
+        },
+        {
+          "hex": "#db6d57",
+          "coverage": 0.0338
+        },
+        {
+          "hex": "#c33f23",
+          "coverage": 0.0248
+        }
+      ],
+      "detail": {
+        "energy": 19.5692
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 10,
+      "cropPath": "region-10.png"
+    },
+    {
+      "id": "athlete-cutout",
+      "kind": "plate",
+      "note": "Isolated transparent-background studio action cutout of male sprinter in black training top and shorts leaning forward in foreground, clipped at the lower orange hero seam",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0.369,
+        "y": 0.2804,
+        "w": 0.2574,
+        "h": 0.4286
+      },
+      "px": {
+        "x": 496,
+        "y": 212,
+        "w": 346,
+        "h": 324
+      },
+      "aspect": 1.0679,
+      "palette": [
+        {
+          "hex": "#e73818",
+          "coverage": 0.4313
+        },
+        {
+          "hex": "#f6f5f5",
+          "coverage": 0.2766
+        },
+        {
+          "hex": "#111214",
+          "coverage": 0.217
+        },
+        {
+          "hex": "#323538",
+          "coverage": 0.0395
+        },
+        {
+          "hex": "#8e614e",
+          "coverage": 0.0356
+        }
+      ],
+      "detail": {
+        "energy": 25.9003
+      },
+      "medium": "raster",
+      "plate": "assets/plates/athlete-cutout.png",
+      "text": null,
+      "number": 11,
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 13600,
+        "totalPixels": 112104,
+        "remainingPixels": 98504,
+        "excludedFraction": 0.12131592093056448,
+        "fullyExcluded": false,
+        "regions": [
+          {
+            "id": "hero-backdrop-my",
+            "kind": "text",
+            "cropPx": {
+              "x": 0,
+              "y": 0,
+              "w": 76,
+              "h": 100
+            },
+            "pixels": 7600
+          },
+          {
+            "id": "hero-backdrop-ym",
+            "kind": "text",
+            "cropPx": {
+              "x": 286,
+              "y": 0,
+              "w": 60,
+              "h": 100
+            },
+            "pixels": 6000
+          }
+        ],
+        "ignoredContainers": []
+      },
+      "cropPath": "region-11.png",
+      "referencePath": "reference-11.png"
+    },
+    {
+      "id": "metric-emom",
+      "kind": "text",
+      "note": "White seven-segment LED readout 04:00 above EMOM label",
+      "grid": null,
+      "box": {
+        "x": 0.8155,
+        "y": 0.1905,
+        "w": 0.1384,
+        "h": 0.1138
+      },
+      "px": {
+        "x": 1096,
+        "y": 144,
+        "w": 186,
+        "h": 86
+      },
+      "aspect": 2.1628,
+      "palette": [
+        {
+          "hex": "#e73a19",
+          "coverage": 0.749
+        },
+        {
+          "hex": "#f8f6f2",
+          "coverage": 0.1473
+        },
+        {
+          "hex": "#ce4d31",
+          "coverage": 0.055
+        },
+        {
+          "hex": "#f7cbbc",
+          "coverage": 0.0252
+        },
+        {
+          "hex": "#ed9d8a",
+          "coverage": 0.0235
+        }
+      ],
+      "detail": {
+        "energy": 21.4135
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 12,
+      "cropPath": "region-12.png"
+    },
+    {
+      "id": "metric-1rm",
+      "kind": "text",
+      "note": "White seven-segment LED readout 85% with faint unlit ghost digit above 1RM label",
+      "grid": null,
+      "box": {
+        "x": 0.8185,
+        "y": 0.3439,
+        "w": 0.1339,
+        "h": 0.1138
+      },
+      "px": {
+        "x": 1100,
+        "y": 260,
+        "w": 180,
+        "h": 86
+      },
+      "aspect": 2.093,
+      "palette": [
+        {
+          "hex": "#e73a19",
+          "coverage": 0.8462
+        },
+        {
+          "hex": "#f8f6f2",
+          "coverage": 0.0893
+        },
+        {
+          "hex": "#cc492d",
+          "coverage": 0.0311
+        },
+        {
+          "hex": "#f2ae9d",
+          "coverage": 0.0247
+        },
+        {
+          "hex": "#c46954",
+          "coverage": 0.0088
+        }
+      ],
+      "detail": {
+        "energy": 15.1465
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 13,
+      "cropPath": "region-13.png"
+    },
+    {
+      "id": "metric-retention",
+      "kind": "text",
+      "note": "White seven-segment LED readout 92% with faint unlit ghost digit above RETENTION label",
+      "grid": null,
+      "box": {
+        "x": 0.8185,
+        "y": 0.4947,
+        "w": 0.1339,
+        "h": 0.1164
+      },
+      "px": {
+        "x": 1100,
+        "y": 374,
+        "w": 180,
+        "h": 88
+      },
+      "aspect": 2.0455,
+      "palette": [
+        {
+          "hex": "#e73a19",
+          "coverage": 0.836
+        },
+        {
+          "hex": "#f8f5f1",
+          "coverage": 0.0778
+        },
+        {
+          "hex": "#f6b4a3",
+          "coverage": 0.0409
+        },
+        {
+          "hex": "#c7492f",
+          "coverage": 0.0312
+        },
+        {
+          "hex": "#e58977",
+          "coverage": 0.0142
+        }
+      ],
+      "detail": {
+        "energy": 16.7053
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 14,
+      "cropPath": "region-14.png"
+    },
+    {
+      "id": "timetable-heading",
+      "kind": "text",
+      "note": "DAILY TRAINING BLOCKS uppercase section label on matte-black ground",
+      "grid": null,
+      "box": {
+        "x": 0.0179,
+        "y": 0.7328,
+        "w": 0.1741,
+        "h": 0.0423
+      },
+      "px": {
+        "x": 24,
+        "y": 554,
+        "w": 234,
+        "h": 32
+      },
+      "aspect": 7.3125,
+      "palette": [
+        {
+          "hex": "#09090b",
+          "coverage": 0.7867
+        },
+        {
+          "hex": "#ececeb",
+          "coverage": 0.1096
+        },
+        {
+          "hex": "#afafae",
+          "coverage": 0.0501
+        },
+        {
+          "hex": "#727271",
+          "coverage": 0.0408
+        },
+        {
+          "hex": "#3c3c3c",
+          "coverage": 0.0128
+        }
+      ],
+      "detail": {
+        "energy": 59.1672
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 15,
+      "cropPath": "region-15.png"
+    },
+    {
+      "id": "block-0600",
+      "kind": "text",
+      "note": "Red LED 06:00 above STRENGTH BASE and BARBELL 80%",
+      "grid": null,
+      "reviewGroup": "timetable-block",
+      "box": {
+        "x": 0.0357,
+        "y": 0.7989,
+        "w": 0.1801,
+        "h": 0.164
+      },
+      "px": {
+        "x": 48,
+        "y": 604,
+        "w": 242,
+        "h": 124
+      },
+      "aspect": 1.9516,
+      "palette": [
+        {
+          "hex": "#0b090a",
+          "coverage": 0.77
+        },
+        {
+          "hex": "#2e0b0b",
+          "coverage": 0.1015
+        },
+        {
+          "hex": "#f44335",
+          "coverage": 0.0688
+        },
+        {
+          "hex": "#4f0909",
+          "coverage": 0.0323
+        },
+        {
+          "hex": "#d3473f",
+          "coverage": 0.0275
+        }
+      ],
+      "detail": {
+        "energy": 21.9228
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 16,
+      "cropPath": "region-16.png"
+    },
+    {
+      "id": "block-0930",
+      "kind": "text",
+      "note": "Amber LED 09:30 above ENGINE EMOM and 40 MIN",
+      "grid": null,
+      "reviewGroup": "timetable-block",
+      "box": {
+        "x": 0.2321,
+        "y": 0.7989,
+        "w": 0.1801,
+        "h": 0.164
+      },
+      "px": {
+        "x": 312,
+        "y": 604,
+        "w": 242,
+        "h": 124
+      },
+      "aspect": 1.9516,
+      "palette": [
+        {
+          "hex": "#0b0a09",
+          "coverage": 0.7643
+        },
+        {
+          "hex": "#2e1e0a",
+          "coverage": 0.1194
+        },
+        {
+          "hex": "#f7b016",
+          "coverage": 0.074
+        },
+        {
+          "hex": "#4c2a0a",
+          "coverage": 0.023
+        },
+        {
+          "hex": "#d19d34",
+          "coverage": 0.0192
+        }
+      ],
+      "detail": {
+        "energy": 23.9144
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 17,
+      "cropPath": "region-17.png"
+    },
+    {
+      "id": "block-1215",
+      "kind": "text",
+      "note": "Red LED 12:15 with ghost segments above POWER & SPRINT and INTERVAL",
+      "grid": null,
+      "reviewGroup": "timetable-block",
+      "box": {
+        "x": 0.4152,
+        "y": 0.7989,
+        "w": 0.1801,
+        "h": 0.164
+      },
+      "px": {
+        "x": 558,
+        "y": 604,
+        "w": 242,
+        "h": 124
+      },
+      "aspect": 1.9516,
+      "palette": [
+        {
+          "hex": "#0b090a",
+          "coverage": 0.8391
+        },
+        {
+          "hex": "#2b1010",
+          "coverage": 0.0687
+        },
+        {
+          "hex": "#f54637",
+          "coverage": 0.0415
+        },
+        {
+          "hex": "#470909",
+          "coverage": 0.0345
+        },
+        {
+          "hex": "#a2a2a2",
+          "coverage": 0.0162
+        }
+      ],
+      "detail": {
+        "energy": 18.8422
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 18,
+      "cropPath": "region-18.png"
+    },
+    {
+      "id": "block-1730",
+      "kind": "text",
+      "note": "Amber LED 17:30 with ghost segments above CONDITIONING and THRESHOLD",
+      "grid": null,
+      "reviewGroup": "timetable-block",
+      "box": {
+        "x": 0.6042,
+        "y": 0.7989,
+        "w": 0.1801,
+        "h": 0.164
+      },
+      "px": {
+        "x": 812,
+        "y": 604,
+        "w": 242,
+        "h": 124
+      },
+      "aspect": 1.9516,
+      "palette": [
+        {
+          "hex": "#0b0a09",
+          "coverage": 0.8192
+        },
+        {
+          "hex": "#2d1f0c",
+          "coverage": 0.0958
+        },
+        {
+          "hex": "#f8af17",
+          "coverage": 0.0485
+        },
+        {
+          "hex": "#4c2d0a",
+          "coverage": 0.0205
+        },
+        {
+          "hex": "#efefef",
+          "coverage": 0.0161
+        }
+      ],
+      "detail": {
+        "energy": 23.1866
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 19,
+      "cropPath": "region-19.png"
+    },
+    {
+      "id": "block-1900",
+      "kind": "text",
+      "note": "Red LED 19:00 with ghost segments above HEAVY COMPOUND and 1RM TEST",
+      "grid": null,
+      "reviewGroup": "timetable-block",
+      "box": {
+        "x": 0.7932,
+        "y": 0.7989,
+        "w": 0.186,
+        "h": 0.164
+      },
+      "px": {
+        "x": 1066,
+        "y": 604,
+        "w": 250,
+        "h": 124
+      },
+      "aspect": 2.0161,
+      "palette": [
+        {
+          "hex": "#0a0909",
+          "coverage": 0.7902
+        },
+        {
+          "hex": "#2d0e0d",
+          "coverage": 0.1016
+        },
+        {
+          "hex": "#f54536",
+          "coverage": 0.0504
+        },
+        {
+          "hex": "#343534",
+          "coverage": 0.0295
+        },
+        {
+          "hex": "#520908",
+          "coverage": 0.0283
+        }
+      ],
+      "detail": {
+        "energy": 20.5558
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "number": 20,
+      "cropPath": "region-20.png"
+    }
+  ],
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "foreground-mask",
+      "regionId": "athlete-cutout",
+      "message": "hero-backdrop-my, hero-backdrop-ym exclude 12.1% of this reference. Check that the excluded pixels contain foreground, not artwork between separate text elements. Split overly broad foreground bounds; review grouping must not change geometry."
+    },
+    {
+      "severity": "warning",
+      "code": "measurement-warning",
+      "regionId": null,
+      "message": "region athlete-cutout: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+    },
+    {
+      "severity": "warning",
+      "code": "uncovered-ink",
+      "regionId": null,
+      "message": "6 grid cells have detail outside named regions. This is a coverage heuristic, not proof of missing components."
+    }
+  ],
+  "overlaps": [
+    {
+      "a": "hero-backdrop-my",
+      "b": "athlete-cutout",
+      "pixels": 7600.0,
+      "relationship": "overlapping elements"
+    },
+    {
+      "a": "hero-backdrop-ym",
+      "b": "athlete-cutout",
+      "pixels": 6000.0,
+      "relationship": "overlapping elements"
+    }
+  ],
+  "reviewGroups": {
+    "timetable-block": [
+      "block-0600",
+      "block-0930",
+      "block-1215",
+      "block-1730",
+      "block-1900"
+    ]
+  },
+  "uncoveredInkCells": [
+    "E2",
+    "F2",
+    "C4",
+    "D4",
+    "G4",
+    "H4"
+  ],
+  "comparisonSheets": [
+    {
+      "path": "comparison-1.png",
+      "regionIds": [
+        "athlete-cutout"
+      ]
+    }
+  ]
+}

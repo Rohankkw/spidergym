@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T08:08:00Z",
+  "title": "Design System: Spider Gym",
+  "extensions": {
+    "colorMeta": {
+      "obsidian-ground": {
+        "role": "neutral",
+        "displayName": "Obsidian Ground",
+        "canonical": "#090A0C",
+        "tonalRamp": ["#050607", "#090A0C", "#111317", "#1C1F26", "#2B2F3A", "#4A4E5A", "#8B8F9C", "#F5F5F3"]
+      },
+      "signal-orange": {
+        "role": "primary",
+        "displayName": "Signal Orange",
+        "canonical": "#D8310D",
+        "tonalRamp": ["#3B0C04", "#6B1707", "#A3240B", "#D12E0B", "#E83812", "#F55B38", "#FA957E", "#FFF1EC"]
+      },
+      "led-red": {
+        "role": "secondary",
+        "displayName": "LED Red",
+        "canonical": "#F44335",
+        "tonalRamp": ["#360B08", "#6B1610", "#A6231A", "#D93226", "#F44335", "#F76E63", "#FCA59E", "#FFE7E5"]
+      },
+      "led-amber": {
+        "role": "secondary",
+        "displayName": "LED Amber",
+        "canonical": "#F7B016",
+        "tonalRamp": ["#332303", "#664706", "#9E6E0A", "#CC8F0E", "#F7B016", "#F9C44D", "#FCE09A", "#FFF7DF"]
+      }
+    },
+    "typographyMeta": {
+      "poster": { "displayName": "Poster Backdrop", "purpose": "Monumental brand lettering layered behind the hero athlete cutout." },
+      "display": { "displayName": "Display Headline", "purpose": "Condensed uppercase hero and section headings." },
+      "body": { "displayName": "Body Copy", "purpose": "Concise descriptions and coaching details." },
+      "mono": { "displayName": "Tabular Telemetry", "purpose": "Cadence tags, coach shifts, and timetable metadata." }
+    },
+    "motion": [
+      { "name": "ease-scoreboard", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "140ms segment illumination transition." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Hero Primary CTA",
+      "kind": "button",
+      "refersTo": "button-hero-cta",
+      "description": "High-contrast matte-black CTA over the solid signal-orange hero.",
+      "html": "<button class=\"ds-btn-hero\">BOOK A FREE TRIAL</button>",
+      "css": ".ds-btn-hero { background: #090A0C; color: #FFFFFF; padding: 12px 20px; border: none; border-radius: 0; font-family: 'Work Sans', sans-serif; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; transition: background-color 150ms ease; } .ds-btn-hero:hover { background: #181A20; } .ds-btn-hero:focus-visible { outline: 2px solid #F7B016; outline-offset: 2px; }"
+    },
+    {
+      "name": "Navigation Outline CTA",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Quiet top-bar action button.",
+      "html": "<button class=\"ds-btn-outline\">BOOK A FREE TRIAL</button>",
+      "css": ".ds-btn-outline { background: #0C0D10; color: #FFFFFF; padding: 8px 16px; border: 1px solid rgba(255,255,255,0.2); border-radius: 0; font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; transition: border-color 150ms ease, background-color 150ms ease; } .ds-btn-outline:hover { border-color: rgba(255,255,255,0.5); background: #14161B; }"
+    },
+    {
+      "name": "Trial Form Input",
+      "kind": "input",
+      "description": "Sharp-corner dark input field for trial reservation.",
+      "html": "<input class=\"ds-input\" type=\"text\" placeholder=\"Jordan Ellis\" />",
+      "css": ".ds-input { width: 100%; background: #111317; color: #FFFFFF; border: 1px solid rgba(255,255,255,0.2); border-radius: 0; padding: 12px 14px; font-size: 14px; } .ds-input::placeholder { color: #6C6F76; } .ds-input:focus { outline: 2px solid #F7B016; outline-offset: 2px; border-color: #E83812; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Interval Scoreboard",
+    "overview": "Spider Gym combines a full-bleed solid signal-orange poster hero with a strict, container-free matte-black training ledger below the fold.",
+    "keyCharacteristics": [
+      "Solid #E83812 hero canvas layered behind giant condensed poster type and a transparent athlete cutout.",
+      "Zero card containers: sections divide via 1px hairline rules and column rhythm.",
+      "Custom CSS clip-path seven-segment LED numerals with explicit unlit ghost cells."
+    ],
+    "rules": [
+      { "name": "The Ghost-Cell Rule", "body": "Seven-segment numerals always render unlit 8 background segments at 14% opacity so inactive clock slots carry deliberate physical structure.", "section": "colors" },
+      { "name": "The No-Box Rule", "body": "Never wrap training programs, coaches, or membership tiers in bordered cards or elevated boxes; separate peers strictly with 1px hairline dividers.", "section": "colors" }
+    ],
+    "dos": [
+      "Do keep every hero human portrait as a native RGBA transparent PNG cutout layered over the poster typography.",
+      "Do render every clock, metric, and schedule time using SevenSegment with explicit unlit ghost segments.",
+      "Do separate rows, timetable blocks, and membership tiers strictly with 1px hairlines."
+    ],
+    "donts": [
+      "Don't wrap training tracks, coaches, or pricing plans in rounded card containers.",
+      "Don't add neon CSS box-shadow glows, gradient text, or soft radial blobs behind LED numerals.",
+      "Don't load external font CDNs; keep all .woff2 fonts self-hosted under public/fonts/."
+    ]
+  }
+}

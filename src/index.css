@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Karantina";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/karantina-400-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Karantina";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/karantina-700-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Work Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/work-sans-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/jetbrains-mono-latin.woff2") format("woff2");
+}
+
+:root {
+  --bg-obsidian: #090a0c;
+  --bg-elevated: #111216;
+  --bg-signal: #d8310d;
+  --text-primary: #f5f5f3;
+  --text-secondary: #a1a3a8;
+  --text-muted: #8d919a;
+  --led-red: #f44335;
+  --led-amber: #f7b016;
+  --hairline: rgba(255, 255, 255, 0.12);
+  --hairline-orange: rgba(255, 255, 255, 0.22);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+  font-family: "Work Sans", system-ui, -apple-system, sans-serif;
+}
+
+::selection {
+  background-color: var(--bg-signal);
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-obsidian);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272930;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d4049;
+}
+
+:focus-visible {
+  outline: 2px solid var(--led-amber);
+  outline-offset: 2px;
+}
+
+.font-display {
+  font-family: "Karantina", sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Seven-segment LED cell geometry (ghost + lit segments) */
+.seg-digit {
+  position: relative;
+  display: inline-block;
+  width: 0.62em;
+  height: 1em;
+}
+
+.seg-bar {
+  position: absolute;
+  background: var(--seg-ghost, rgba(255, 255, 255, 0.14));
+  transition: background-color 140ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 140ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.seg-bar.is-on {
+  background: var(--seg-on, #ffffff);
+}
+
+.seg-phosphor .seg-bar.is-on {
+  filter: drop-shadow(0 0 6px var(--seg-on, #f44335));
+}
+
+@keyframes heroEnter {
+  from {
+    opacity: 1;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-enter {
+  animation: heroEnter 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes slideProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.slide-progress-fill {
+  animation: slideProgress 5s linear forwards;
+}
+
+/* Horizontal segments: a (top), g (mid), d (bot) */
+.seg-a,
+.seg-g,
+.seg-d {
+  left: 14%;
+  width: 72%;
+  height: 11%;
+  clip-path: polygon(10% 0%, 90% 0%, 100% 50%, 90% 100%, 10% 100%, 0% 50%);
+}
+.seg-a {
+  top: 0%;
+}
+.seg-g {
+  top: 44.5%;
+}
+.seg-d {
+  bottom: 0%;
+}
+
+/* Vertical segments: f, b, e, c */
+.seg-f,
+.seg-b,
+.seg-e,
+.seg-c {
+  width: 17%;
+  height: 41%;
+  clip-path: polygon(50% 0%, 100% 12%, 100% 88%, 50% 100%, 0% 88%, 0% 12%);
+}
+.seg-f {
+  top: 5%;
+  left: 0%;
+}
+.seg-b {
+  top: 5%;
+  right: 0%;
+}
+.seg-e {
+  bottom: 5%;
+  left: 0%;
+}
+.seg-c {
+  bottom: 5%;
+  right: 0%;
+}
+
+.seg-colon {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.24em;
+  width: 0.24em;
+  height: 1em;
+}
+
+.seg-dot {
+  display: block;
+  width: 0.13em;
+  height: 0.13em;
+  background: var(--seg-on, #ffffff);
+}
+
+.seg-dot.is-off {
+  background: var(--seg-ghost, rgba(255, 255, 255, 0.14));
+}
+
+/* Hero cutout & backdrop depth transitions (GPU transform + opacity only) */
+.hero-backdrop-layer {
+  transition: opacity 150ms var(--ease-out), transform 150ms var(--ease-out);
+}
+.hero-backdrop-layer.is-active {
+  transition: opacity 340ms var(--ease-out), transform 340ms var(--ease-out);
+}
+
+.hero-cutout-layer {
+  transition: opacity 150ms var(--ease-out), transform 150ms var(--ease-out);
+}
+.hero-cutout-layer.is-active {
+  transition: opacity 420ms var(--ease-out) 60ms, transform 420ms var(--ease-out) 60ms;
+}
+
+.hero-depth-target {
+  transition: transform 220ms var(--ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .seg-bar,
+  .hero-depth-target {
+    transition: none;
+  }
+  .hero-enter,
+  .slide-progress-fill {
+    animation: none;
+  }
+  .hero-backdrop-layer,
+  .hero-backdrop-layer.is-active,
+  .hero-cutout-layer,
+  .hero-cutout-layer.is-active {
+    transition: opacity 200ms ease;
+    transform: none !important;
+  }
+}
