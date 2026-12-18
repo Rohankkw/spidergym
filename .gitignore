@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+*.local
+
+# Impeccable runtime artifacts (keep config.json, design.json, surfaces/)
+.impeccable/build/
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/config.local.json
